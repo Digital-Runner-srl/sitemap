@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/"/>
@@ -987,6 +987,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalrunner.it/blog/podcast-marketing/"/>
   </url>
   <url>
+    <loc>https://digitalrunner.it/blog/posizionamento-google/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitalrunner.it/en/blog/google-ranking-factors/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/posizionamento-google/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalrunner.it/blog/posizionamento-google/"/>
+  </url>
+  <url>
     <loc>https://digitalrunner.it/blog/prezzi-google-ads/</loc>
     <lastmod>2026-08-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://digitalrunner.it/en/blog/google-ads-pricing/"/>
@@ -1268,7 +1278,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/blog/tema/seo-geo/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/tema/seo-geo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/theme/seo-geo/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/theme/seo-geo/"/>
@@ -1632,7 +1642,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/en/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/"/>
@@ -2189,6 +2199,16 @@
     <xhtml:link rel="alternate" hreflang="fr-BE" href="https://digitalrunner.it/fr/blog/google-merchant-center/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/google-merchant-center/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalrunner.it/blog/google-merchant-center/"/>
+  </url>
+  <url>
+    <loc>https://digitalrunner.it/en/blog/google-ranking-factors/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitalrunner.it/en/blog/google-ranking-factors/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/posizionamento-google/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalrunner.it/blog/posizionamento-google/"/>
   </url>
   <url>
     <loc>https://digitalrunner.it/en/blog/google-shopping-ads/</loc>
@@ -2772,7 +2792,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/en/blog/topic/seo-geo/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/tema/seo-geo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/theme/seo-geo/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/theme/seo-geo/"/>
@@ -3312,7 +3332,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/en/resources/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/risorse/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/ressources/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/ressources/"/>
@@ -3916,7 +3936,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/fr/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/"/>
@@ -4695,6 +4715,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalrunner.it/blog/podcast-marketing/"/>
   </url>
   <url>
+    <loc>https://digitalrunner.it/fr/blog/positionnement-google/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitalrunner.it/en/blog/google-ranking-factors/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://digitalrunner.it/fr/blog/positionnement-google/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/posizionamento-google/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalrunner.it/blog/posizionamento-google/"/>
+  </url>
+  <url>
     <loc>https://digitalrunner.it/fr/blog/principes-de-cialdini/</loc>
     <lastmod>2026-09-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://digitalrunner.it/en/blog/principles-of-persuasion/"/>
@@ -5036,7 +5066,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/fr/blog/theme/seo-geo/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/blog/tema/seo-geo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/blog/theme/seo-geo/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/blog/theme/seo-geo/"/>
@@ -5716,7 +5746,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/fr/ressources/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/risorse/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/ressources/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/ressources/"/>
@@ -6506,7 +6536,7 @@
   </url>
   <url>
     <loc>https://digitalrunner.it/risorse/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://digitalrunner.it/risorse/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://digitalrunner.it/fr/ressources/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://digitalrunner.it/fr/ressources/"/>
